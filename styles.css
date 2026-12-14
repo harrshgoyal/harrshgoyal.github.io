@@ -143,13 +143,13 @@ code { font: .9em var(--mono); }
 .case:has(> figure), :root.draft .case:has(> .fig-slot) { grid-template-columns: 1.15fr 1fr; align-items: start; }
 .case-meta { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 10px; }
 /* Logo header, the standard for any card with a logo (README, "Logos").
-   Every logo covers the same area, --logo-side² (≈ 3220 px²); its height follows from
+   Every logo covers the same area, --logo-side² (≈ 7250 px²); its height follows from
    its aspect ratio --ar (set on .case-head as W/H). The title sits on the logo's vertical
    centre (grid rows 1fr | title | 1fr), and the details hang directly below the title,
    at the logo's lower edge. */
 .case-head {
-  --logo-side: 56.75px;
-  --logo-h: 46px;
+  --logo-side: 85px;
+  --logo-h: 69px;
   /* fixed logo column: every logo is centred in it, so all titles start at the same indent.
      1.5 × --logo-side fits logos up to 2.25 : 1; wider ones are scaled down to fit. */
   --logo-box: calc(var(--logo-side) * 1.5);
