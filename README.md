@@ -13,7 +13,7 @@ A static site in plain HTML, CSS and JavaScript. It has no build step and no dep
 | `script.js` | Theme toggle, project filters, draft mode |
 | `charts.js` | Interactive SVG charts (emittance, phase-space ellipses) drawn from the thesis tables. Data lives at the top of each chart function |
 | `projects/` | One page per in-depth case study (currently `mue1-phase-space.html`) |
-| `assets/logos/` | Project logos (from each project's GitHub repo, resized to 144 px high WebP) |
+| `assets/logos/` | Project logos (from each project's GitHub repo) and institute logos for the timeline, 144 px high WebP; `NAME-dark.webp` is the dark-mode version |
 | `assets/figures/` | Plots and images (see its README for the approval and quality checklist) |
 | `*.pdf` | Reference material (CV, thesis, paper). **All PDFs are git-ignored and never published.** |
 
@@ -43,17 +43,34 @@ Copy an existing `<article class="case">` block in `work.html`: research goes in
 
 ## Logos
 
-Every logo uses the same layout. The logo sits on the left of the card, the title is centred vertically on it, and the short details (date, place) sit directly below the title at the logo's lower edge. All logos cover the same area, about 7250 px² (`--logo-side` in `styles.css`); the CSS computes each logo's height from its aspect ratio, so wide logos come out shorter. Each logo is centred in a fixed-width column (`--logo-box`), so all titles start at the same indent.
+Anything with a logo, on any page, uses the same layout (`.logo-head` in `styles.css`):
+
+- The logo sits on the left, centred in a fixed-width column, so all titles start at the same indent.
+- The title is centred vertically on the logo; the details (date, place) start on the next line at the title's indent.
+- Every logo covers the same area, about 7250 px² (`--logo-side`); the CSS computes each logo's height from its aspect ratio, so wide logos come out shorter. Logos wider than 2.25 : 1 are scaled down to fit the column.
+- Variants: `--logo-scale` resizes a group (the timeline's institute logos use 0.75); class `plain` drops the tile border, for transparent logos; a logo with a dark-mode version is two `<img>` with classes `light-only` and `dark-only`.
+
+To add one:
 
 1. Save the logo in `assets/logos/` as WebP, about 144 px high (sharp on high-resolution screens).
-2. In the card, replace the `case-meta` line and the `<h3>` with the following, where W and H are the image's pixel width and height:
+2. Use this markup, where W and H are the image's pixel width and height. The heading can be any level (`h1`–`h4`), and the details line is optional. In a project card it replaces the `case-meta` line and the `<h3>`.
 
 ```html
-<div class="case-head" style="--ar: W/H">
-  <img class="case-logo" src="assets/logos/NAME.webp" width="W" height="H" alt="" loading="lazy">
+<div class="logo-head" style="--ar: W/H">
+  <img src="assets/logos/NAME.webp" width="W" height="H" alt="" loading="lazy">
   <h3>Title</h3>
   <div class="case-meta"><span class="label">…</span><span class="label">…</span></div>
 </div>
+```
+
+Institute logo in the Home page timeline, with a dark-mode version:
+
+```html
+<li><time>2022</time><div class="logo-head plain" style="--ar: W/H">
+  <img class="light-only" src="assets/logos/eth.webp" width="W" height="H" alt="ETH Zurich" loading="lazy">
+  <img class="dark-only" src="assets/logos/eth-dark.webp" width="W" height="H" alt="ETH Zurich" loading="lazy">
+  <strong>Title</strong><span>Description</span>
+</div></li>
 ```
 
 ## Publishing (GitHub Pages)
