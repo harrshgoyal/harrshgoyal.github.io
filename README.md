@@ -39,7 +39,22 @@ Each page in the top menu (Home, Work, Publications, Skills, CV) is its own HTML
 
 ## Adding a project
 
-Copy an existing `<article class="case">` block in `work.html`: research goes in the first list, software in **Projects** (newest first). Fill in **Question / My role / Result**, the tags, and evidence links (DOI, code, slides). Set `data-tags` to one or more of `particle`, `cosmology`, `software` for the filters. Give it an `id` and link to it from the skills table in `skills.html` as `work.html#id`.
+Copy an existing `<article class="case">` block in `work.html`: research goes in the first list, software in **Projects** (newest first). Fill in **Goal / Role / Result**, the tags, and evidence links (DOI, code, slides). Set `data-tags` to one or more of `particle`, `cosmology`, `software` for the filters. Give it an `id` and link to it from the skills table in `skills.html` as `work.html#id`.
+
+## Logos
+
+Every logo uses the same layout. The logo sits on the left of the card, the title is centred vertically on it, and the short details (date, place) sit directly below the title at the logo's lower edge. All logos cover the same area, about 3220 px² (`--logo-side` in `styles.css`); the CSS computes each logo's height from its aspect ratio, so wide logos come out shorter.
+
+1. Save the logo in `assets/logos/` as WebP, about 144 px high (sharp on high-resolution screens).
+2. In the card, replace the `case-meta` line and the `<h3>` with the following, where W and H are the image's pixel width and height:
+
+```html
+<div class="case-head" style="--ar: W/H">
+  <img class="case-logo" src="assets/logos/NAME.webp" width="W" height="H" alt="" loading="lazy">
+  <h3>Title</h3>
+  <div class="case-meta"><span class="label">…</span><span class="label">…</span></div>
+</div>
+```
 
 ## Publishing (GitHub Pages)
 

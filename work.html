@@ -161,7 +161,13 @@
 
   <!-- ===================== PROJECTS =====================
        Software projects, newest first. Same <article class="case"> format as above;
-       the filter buttons at the top of the page apply here too. -->
+       the filter buttons at the top of the page apply here too.
+       Logo header (standard for any card with a logo, see README "Logos"):
+         <div class="case-head" style="--ar: W/H">  (W, H = the image's pixel size)
+           <img class="case-logo" src="assets/logos/NAME.webp" width="W" height="H" alt="" loading="lazy">
+           <h3>Title</h3>
+           <div class="case-meta">…</div>
+         </div> -->
   <section class="section" id="projects">
     <div class="wrap">
       <div class="section-head">
@@ -171,12 +177,10 @@
 
         <article class="case" id="accelotl" data-tags="particle software">
           <div>
-            <div class="case-head">
+            <div class="case-head" style="--ar: 283/144">
               <img class="case-logo" src="assets/logos/accelotl.webp" width="283" height="144" alt="" loading="lazy">
-              <div>
-                <div class="case-meta"><span class="label">Software · 2026</span><span class="label">Open source · MIT licence</span></div>
-                <h3>Accelotl: a CAD-aware jacket for Geant4</h3>
-              </div>
+              <h3>Accelotl: a CAD-aware jacket for Geant4</h3>
+              <div class="case-meta"><span class="label">Software · 2026</span><span class="label">Open source · MIT licence</span></div>
             </div>
             <p class="summary">A tool for building and editing Geant4 geometry graphically, as in a CAD program, with accurate conversion between CAD formats, GDML and G4beamline.</p>
             <dl>
@@ -197,12 +201,10 @@
 
         <article class="case" id="knnpy" data-tags="cosmology software">
           <div>
-            <div class="case-head">
+            <div class="case-head" style="--ar: 179/144">
               <img class="case-logo" src="assets/logos/knnpy.webp" width="179" height="144" alt="" loading="lazy">
-              <div>
-                <div class="case-meta"><span class="label">Software · 2025</span><span class="label">IISER Pune</span></div>
-                <h3>kNNpy: nearest-neighbour statistics for cosmology</h3>
-              </div>
+              <h3>kNNpy: nearest-neighbour statistics for cosmology</h3>
+              <div class="case-meta"><span class="label">Software · 2025</span><span class="label">IISER Pune</span></div>
             </div>
             <p class="summary">A Python package for higher-order clustering analyses using k-nearest-neighbour distributions, developed with the group of Arka Banerjee.</p>
             <dl>
