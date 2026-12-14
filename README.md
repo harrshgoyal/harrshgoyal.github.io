@@ -43,7 +43,7 @@ Copy an existing `<article class="case">` block in `work.html`: research goes in
 
 ## Logos
 
-Every logo uses the same layout. The logo sits on the left of the card, the title is centred vertically on it, and the short details (date, place) sit directly below the title at the logo's lower edge. All logos cover the same area, about 3220 px² (`--logo-side` in `styles.css`); the CSS computes each logo's height from its aspect ratio, so wide logos come out shorter.
+Every logo uses the same layout. The logo sits on the left of the card, the title is centred vertically on it, and the short details (date, place) sit directly below the title at the logo's lower edge. All logos cover the same area, about 3220 px² (`--logo-side` in `styles.css`); the CSS computes each logo's height from its aspect ratio, so wide logos come out shorter. Each logo is centred in a fixed-width column (`--logo-box`), so all titles start at the same indent.
 
 1. Save the logo in `assets/logos/` as WebP, about 144 px high (sharp on high-resolution screens).
 2. In the card, replace the `case-meta` line and the `<h3>` with the following, where W and H are the image's pixel width and height:
