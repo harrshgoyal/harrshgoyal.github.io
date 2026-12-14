@@ -49,7 +49,7 @@ Anything with a logo, on any page, uses the same layout (`.logo-head` in `styles
 - The title is centred vertically on the logo; the details (date, place) start on the next line at the title's indent.
 - Every logo covers the same area, about 7250 px² (`--logo-side`); the CSS computes each logo's height from its aspect ratio, so wide logos come out shorter. Logos wider than 2.25 : 1 are scaled down to fit the column.
 - Two layouts share these sizing rules: `.logo-head` (logo left, title beside it) and `.logo-stack` (logo on top, text centred below; used for the degrees in the Home timeline).
-- Variants: `--logo-scale` resizes a group (the Home timeline uses 0.75); class `plain` drops the tile border, for transparent logos; a logo with a dark-mode version is two `<img>` with classes `light-only` and `dark-only`. If the dark image has a different shape (e.g. a square tile), give that `<img>` its own `style="--ar: W/H"`.
+- Variants: `--logo-scale` resizes a group (the Home timeline uses 0.75, and 1.5 for its degree logos); class `plain` drops the tile border, for transparent logos; a logo with a dark-mode version is two `<img>` with classes `light-only` and `dark-only`. If the dark image has a different shape (e.g. a square tile), give that `<img>` its own `style="--ar: W/H"`.
 
 To add one:
 
