@@ -127,24 +127,6 @@
           </figure>
         </article>
 
-        <article class="case" id="knnpy" data-tags="cosmology software">
-          <div>
-            <div class="case-meta"><span class="label">Software · 2025</span><span class="label">IISER Pune</span></div>
-            <h3>kNNpy: nearest-neighbour statistics for cosmology</h3>
-            <p class="summary">A Python package for higher-order clustering analyses using k-nearest-neighbour distributions, developed with the group of Arka Banerjee.</p>
-            <dl>
-              <dt>Question</dt><dd>kNN distributions capture clustering information beyond the two-point correlation function. How can this be made easy to apply to cosmological data and simulations?</dd>
-              <dt>My role</dt><dd>Co-developer of the package as part of a collaborative development team.</dd>
-            </dl>
-            <ul class="tags"><li>Python</li><li>Cosmology</li><li>Open source</li></ul>
-            <div class="evidence">
-              <a href="https://kitnenikatnivasi.github.io/" target="_blank" rel="noopener">Project website ↗</a>
-              <a href="https://github.com/KitneNikatNivasi/cosmo-kNN" target="_blank" rel="noopener">Code on GitHub ↗</a>
-            </div>
-          </div>
-          <div class="fig-slot draft-only">Figure placeholder: e.g. an example kNN-CDF plot produced with the package.</div>
-        </article>
-
         <article class="case" id="lensing" data-tags="cosmology">
           <div>
             <div class="case-meta"><span class="label">Research project · 2022–2024</span><span class="label">IISER Pune</span></div>
@@ -173,6 +155,60 @@
             <p class="summary">Work in the Crivelli group at ETH Zurich on the MuMass experiment (precision spectroscopy of muonium) and the GRASIAN project, covering data analysis and experimental design.</p>
             <ul class="tags"><li>Precision physics</li><li>Data analysis</li><li>Experimental design</li></ul>
           </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS =====================
+       Software projects, newest first. Same <article class="case"> format as above;
+       the filter buttons at the top of the page apply here too. -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p>Software I have built or co-developed, newest first.</p>
+      </div>
+      <div class="cases">
+
+        <article class="case" id="accelotl" data-tags="particle software">
+          <div>
+            <div class="case-meta"><span class="label">Software · 2026</span><span class="label">Open source · MIT licence</span></div>
+            <h3>Accelotl: a CAD-aware jacket for Geant4</h3>
+            <p class="summary">A tool for building and editing Geant4 geometry graphically, as in a CAD program, with accurate conversion between CAD formats, GDML and G4beamline.</p>
+            <dl>
+              <dt>Question</dt><dd>In precision experiments the simulated geometry can quietly drift away from the CAD model of the real apparatus. Can one description drive both, so that Geant4 simulates exactly the geometry you see?</dd>
+              <dt>What it does</dt><dd>One text file (<code>.acc</code>) describes the experiment: CAD imports (STEP, IGES, STL and more), primitive solids, materials, beam and detectors. A browser GUI shows it in 3D for selecting, measuring and moving parts on the exact CAD geometry. Every GUI change becomes a reviewed Before/After edit of the text. A generic Geant4 program then simulates that same geometry, with field maps, spin tracking and reproducible per-event seeds.</dd>
+              <dt>My role</dt><dd>Creator and developer.</dd>
+              <dt>Status</dt><dd>Released in December 2026 with a 70-page user manual. Presented at the muEDM Collaboration Meeting, PSI, December 2026.</dd>
+            </dl>
+            <ul class="tags"><li>C++</li><li>Geant4</li><li>Python</li><li>OpenCASCADE</li><li>CAD</li><li>Open source</li></ul>
+            <div class="evidence">
+              <a href="https://github.com/Deciskon/Accelotl" target="_blank" rel="noopener">Code on GitHub ↗</a>
+              <a href="https://github.com/Deciskon/Accelotl/blob/main/Accelotl-Manual.pdf" target="_blank" rel="noopener">User manual (PDF) ↗</a>
+              <a href="publications.html">Talk, Dec 2026</a>
+            </div>
+          </div>
+          <div class="fig-slot draft-only">Figure placeholder: a screenshot of the Accelotl GUI showing the public demo project (examples/demo), not muEDM geometry.</div>
+        </article>
+
+        <article class="case" id="knnpy" data-tags="cosmology software">
+          <div>
+            <div class="case-meta"><span class="label">Software · 2025</span><span class="label">IISER Pune</span></div>
+            <h3>kNNpy: nearest-neighbour statistics for cosmology</h3>
+            <p class="summary">A Python package for higher-order clustering analyses using k-nearest-neighbour distributions, developed with the group of Arka Banerjee.</p>
+            <dl>
+              <dt>Question</dt><dd>kNN distributions capture clustering information beyond the two-point correlation function. How can this be made easy to apply to cosmological data and simulations?</dd>
+              <dt>My role</dt><dd>Co-developer of the package as part of a collaborative development team.</dd>
+            </dl>
+            <ul class="tags"><li>Python</li><li>Cosmology</li><li>Open source</li></ul>
+            <div class="evidence">
+              <a href="https://kitnenikatnivasi.github.io/" target="_blank" rel="noopener">Project website ↗</a>
+              <a href="https://github.com/KitneNikatNivasi/cosmo-kNN" target="_blank" rel="noopener">Code on GitHub ↗</a>
+            </div>
+          </div>
+          <div class="fig-slot draft-only">Figure placeholder: e.g. an example kNN-CDF plot produced with the package.</div>
         </article>
 
       </div>

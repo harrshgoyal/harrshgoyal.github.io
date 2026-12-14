@@ -5,7 +5,7 @@ A static site in plain HTML, CSS and JavaScript. It has no build step and no dep
 | File | Purpose |
 |---|---|
 | `index.html` | Home: summary banner, muEDM explainer, timeline, contact. Also redirects old single-page links (`index.html#work`, `#thesis`, …) to the new pages |
-| `work.html` | Case studies with the topic filters |
+| `work.html` | Case studies with the topic filters, then a **Projects** subsection (software, newest first) |
 | `publications.html` | Publications and talks, newest first |
 | `skills.html` | Skills, each linked to the case studies on `work.html` that use it |
 | `cv.html` | Public CV. Its print stylesheet gives a clean PDF via *Print → Save as PDF* |
@@ -38,7 +38,7 @@ Each page in the top menu (Home, Work, Publications, Skills, CV) is its own HTML
 
 ## Adding a project
 
-Copy an existing `<article class="case">` block in `work.html`. Fill in **Question / My role / Result**, the tags, and evidence links (DOI, code, slides). Set `data-tags` to one or more of `particle`, `cosmology`, `software` for the filters. Give it an `id` and link to it from the skills table in `skills.html` as `work.html#id`.
+Copy an existing `<article class="case">` block in `work.html`: research goes in the first list, software in **Projects** (newest first). Fill in **Question / My role / Result**, the tags, and evidence links (DOI, code, slides). Set `data-tags` to one or more of `particle`, `cosmology`, `software` for the filters. Give it an `id` and link to it from the skills table in `skills.html` as `work.html#id`.
 
 ## Publishing (GitHub Pages)
 
