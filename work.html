@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Selected work — Harrsh Goyal</title>
+  <title>Work — Harrsh Goyal</title>
   <meta name="description" content="Research projects of Harrsh Goyal: muEDM at PSI, the µE1 muon beam phase space, kNNpy, weak lensing, NA62/HIKE at CERN and MuMass at ETH Zurich.">
   <meta name="author" content="Harrsh Goyal">
-  <meta property="og:title" content="Selected work — Harrsh Goyal">
+  <meta property="og:title" content="Work — Harrsh Goyal">
   <meta property="og:description" content="Research projects of Harrsh Goyal: muEDM at PSI, the µE1 muon beam phase space, kNNpy, weak lensing, NA62/HIKE at CERN and MuMass at ETH Zurich.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -46,8 +46,7 @@
   <section class="section page" id="top">
     <div class="wrap">
       <div class="section-head">
-        <h1>Selected work</h1>
-        <p>For each project: the question, what I did myself, and where to check it.</p>
+        <h1>Research</h1>
       </div>
 
       <div class="filters" role="group" aria-label="Filter projects">
@@ -66,7 +65,6 @@
             <p class="summary">Doctoral research in the group of Prof. Bastian Märkisch (Particle Physics at Low Energies, TUM), within the muEDM collaboration at PSI.</p>
             <dl>
               <dt>Focus</dt><dd>Data analysis and systematic-effect studies for the muon EDM measurement, plus hands-on work on the experiment's hardware.</dd>
-              <dt>Status</dt><dd>Started August 2026. Results will appear here as they become public.</dd>
             </dl>
             <ul class="tags"><li>C++/ROOT</li><li>Python</li><li>Geant4</li><li>Systematics</li></ul>
           </div>
@@ -79,13 +77,13 @@
             <h3>6D phase space of the µE1 muon beam for muEDM Phase II</h3>
             <p class="summary">I measured and modelled the muon beam that PSI's µE1 beamline delivers in its Z-configuration, which had not been characterised before.</p>
             <dl>
-              <dt>Question</dt><dd>Which µE1 beam tune gives muEDM Phase II the most usable 125 MeV/c muons, and can simulations reproduce it?</dd>
-              <dt>My role</dt><dd>June 2024 beamtime (setup, detector holders I designed in Onshape, data taking), the full analysis, and modelling in TRANSPORT, XSuite and G4beamline.</dd>
+              <dt>Goal</dt><dd>Find the µE1 beam tune that gives muEDM Phase II the most usable 125 MeV/c muons, and reproduce the beam in simulation.</dd>
+              <dt>Role</dt><dd>June 2024 beamtime (setup, detector holders designed in Onshape, data taking), data analysis, and modelling in TRANSPORT, XSuite and G4beamline.</dd>
               <dt>Result</dt><dd>The Z-configuration's 125 MeV/c tune gave the highest rate measured, <strong>1.1 × 10⁸ μ⁺/s</strong>, with emittances of <strong>920 / 213 mm·mrad</strong>. These emittances are the Phase II beam parameters in the <a href="#paper">2025 design paper</a>. XSuite reproduced the measured beam to within <strong>0.21 %</strong>.</dd>
             </dl>
             <ul class="tags"><li>Beam dynamics</li><li>DAQ</li><li>C++/ROOT</li><li>Python</li><li>XSuite</li><li>G4beamline</li></ul>
             <div class="evidence">
-              <a href="projects/mue1-phase-space.html"><strong>Read the case study →</strong></a>
+              <a href="projects/mue1-phase-space.html"><strong>Case study →</strong></a>
               <a href="https://dr.iiserpune.ac.in/items/798ab5f2-210d-47e6-964f-2ca9cfb8442b" target="_blank" rel="noopener">Thesis ↗</a>
               <span class="muted">Talk: muEDM Collaboration Meeting, PSI, Dec 2024</span>
             </div>
@@ -94,7 +92,7 @@
             <h4>Emittance at 125 MeV/c, Z vs U configuration (mm·mrad)</h4>
             <ul class="legend" aria-hidden="true"><li><i></i>Z-config, 2024 (this work)</li><li><i class="s2"></i>U-config, 2019</li></ul>
             <div data-chart="emittance"></div>
-            <figcaption>Lower is better: more of the beam fits into the experiment's acceptance. U values from M. Sakurai (ETH, 2023).</figcaption>
+            <figcaption>Lower emittance means more of the beam fits within the experiment's acceptance. U values from M. Sakurai (ETH, 2023).</figcaption>
             <details><summary>Show as table</summary>
               <table class="data-table"><thead><tr><th>Tune · plane</th><th class="num">Z 2024</th><th class="num">U 2019</th></tr></thead><tbody>
                 <tr><td>New · x</td><td class="num">920.3 ± 45.4</td><td class="num">946</td></tr>
@@ -113,7 +111,7 @@
             <p class="summary">The collaboration's design paper for muEDM, published in <em>Eur. Phys. J. C</em>. It sets out the physics case, the frozen-spin method and the Phase I apparatus at PSI.</p>
             <dl>
               <dt>Key numbers</dt><dd>Phase I: 23 MeV/c muons in a 2.5 T solenoid, with an effective field of about 165 MV/m in the muon rest frame. Target sensitivity σ(d) ≤ 4 × 10⁻²¹ e·cm in 200 days. Phase II: 125 MeV/c muons, aiming for 6 × 10⁻²³ e·cm.</dd>
-              <dt>My part</dt><dd>Co-author. The Phase II beam it specifies (over 10⁸ μ⁺/s at 125 MeV/c, with emittances of 920 and 213 π mm·mrad) matches my <a href="#thesis">µE1 measurements</a>.</dd>
+              <dt>Role</dt><dd>Co-author. The Phase II beam parameters in the paper (over 10⁸ μ⁺/s at 125 MeV/c; emittances of 920 and 213 π mm·mrad) correspond to the <a href="#thesis">µE1 measurements</a> from my thesis.</dd>
             </dl>
             <ul class="tags"><li>Frozen-spin technique</li><li>Experiment design</li></ul>
             <div class="evidence">
@@ -168,7 +166,6 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Projects</h2>
-        <p>Software I have built or co-developed, newest first.</p>
       </div>
       <div class="cases">
 
@@ -178,10 +175,10 @@
             <h3>Accelotl: a CAD-aware jacket for Geant4</h3>
             <p class="summary">A tool for building and editing Geant4 geometry graphically, as in a CAD program, with accurate conversion between CAD formats, GDML and G4beamline.</p>
             <dl>
-              <dt>Question</dt><dd>In precision experiments the simulated geometry can quietly drift away from the CAD model of the real apparatus. Can one description drive both, so that Geant4 simulates exactly the geometry you see?</dd>
-              <dt>What it does</dt><dd>One text file (<code>.acc</code>) describes the experiment: CAD imports (STEP, IGES, STL and more), primitive solids, materials, beam and detectors. A browser GUI shows it in 3D for selecting, measuring and moving parts on the exact CAD geometry. Every GUI change becomes a reviewed Before/After edit of the text. A generic Geant4 program then simulates that same geometry, with field maps, spin tracking and reproducible per-event seeds.</dd>
-              <dt>My role</dt><dd>Creator and developer.</dd>
-              <dt>Status</dt><dd>Released in December 2026 with a 70-page user manual. Presented at the muEDM Collaboration Meeting, PSI, December 2026.</dd>
+              <dt>Goal</dt><dd>Keep the simulated geometry identical to the CAD model of the apparatus by describing both in one file.</dd>
+              <dt>What it does</dt><dd>A text file (<code>.acc</code>) describes the experiment: CAD imports (STEP, IGES, STL and others), primitive solids, materials, beam and detectors. A browser-based GUI displays the exact CAD geometry in 3D for measuring and editing; each edit is shown as a change to the file for review. A generic Geant4 program simulates the same geometry, with field maps, spin tracking and reproducible per-event seeds.</dd>
+              <dt>Role</dt><dd>Author and developer.</dd>
+              <dt>Status</dt><dd>Released December 2026, with a user manual.</dd>
             </dl>
             <ul class="tags"><li>C++</li><li>Geant4</li><li>Python</li><li>OpenCASCADE</li><li>CAD</li><li>Open source</li></ul>
             <div class="evidence">
@@ -199,8 +196,8 @@
             <h3>kNNpy: nearest-neighbour statistics for cosmology</h3>
             <p class="summary">A Python package for higher-order clustering analyses using k-nearest-neighbour distributions, developed with the group of Arka Banerjee.</p>
             <dl>
-              <dt>Question</dt><dd>kNN distributions capture clustering information beyond the two-point correlation function. How can this be made easy to apply to cosmological data and simulations?</dd>
-              <dt>My role</dt><dd>Co-developer of the package as part of a collaborative development team.</dd>
+              <dt>Goal</dt><dd>Make k-nearest-neighbour (kNN) statistics, which capture clustering information beyond the two-point correlation function, straightforward to apply to cosmological data and simulations.</dd>
+              <dt>Role</dt><dd>Co-developer.</dd>
             </dl>
             <ul class="tags"><li>Python</li><li>Cosmology</li><li>Open source</li></ul>
             <div class="evidence">
@@ -220,7 +217,6 @@
 <footer class="site-footer">
   <div class="wrap">
     <span>© <span data-year>2026</span> Harrsh Goyal</span>
-    <span>Figures are my own unless credited. Collaboration results are shown only where approved for public release.</span>
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>

@@ -38,7 +38,7 @@
     <a class="backlink" href="../work.html#thesis">← All work</a>
     <p class="label" style="margin-top:18px">Master's thesis · Paul Scherrer Institute · 2024–2025</p>
     <h1>Measuring the 6D phase space of the µE1 muon beam</h1>
-    <p class="lede">Phase II of muEDM needs a high-rate beam of 125 MeV/c muons. I helped measure what the µE1 beamline at PSI actually delivers in its Z-configuration, and built simulations that reproduce it.</p>
+    <p class="lede">Phase II of muEDM needs a high-rate beam of 125 MeV/c muons. I helped measure the beam delivered by the µE1 beamline at PSI in its Z-configuration and modelled it in three simulation codes.</p>
   </div>
 
   <div class="stats">
@@ -48,11 +48,11 @@
     <div class="stat"><span class="k">Simulation vs data</span><span class="v">≤ 0.21 %</span><span class="n">largest XSuite deviation from measured beam parameters, across 3 tunes</span></div>
   </div>
 
-  <h2>Why it matters</h2>
+  <h2>Motivation</h2>
   <p>The statistical sensitivity of a frozen-spin EDM search improves with the number of muons stored and with their momentum. Phase II of muEDM plans to use muons of about 125 MeV/c from the µE1 beamline. Earlier characterisations of µE1 covered its <em>U-configuration</em>. In the <em>Z-configuration</em>, the last bending magnet (ASK82) bends the beam the opposite way, which promises higher rates and lower energy dispersion, but it had not been measured.</p>
-  <p>A model of the beamline is only as good as the beam put into it. Measuring the full phase space at the end of the line is the first step towards propagating it backwards and optimising the beam for the experiment.</p>
+  <p>Measuring the full phase space at the end of the line is the first step towards propagating the beam backwards and optimising it for the experiment.</p>
 
-  <h2>What I did</h2>
+  <h2>Contributions</h2>
   <ul class="plain">
     <li><strong>Beamtime, June 2024.</strong> A week-long measurement campaign at µE1 with the PSI muEDM group. I took part in the setup, alignment and data taking.</li>
     <li><strong>Hardware.</strong> I designed the holders for the scintillator-cross trigger (SciCross) and the LaBr₃ calorimeter in Onshape and had them 3D printed. They mount on an XYZ table so the detector can be moved across the beam.</li>
@@ -68,7 +68,7 @@
     <h4>Transverse phase space of the 125 MeV/c beam</h4>
     <ul class="legend" aria-hidden="true"><li><i class="solid"></i>Horizontal (x, x′)</li><li><i class="dash"></i>Vertical (y, y′)</li></ul>
     <div data-chart="ellipses"></div>
-    <figcaption>rms (1σ) ellipses at the SciFi detector, 855 mm after the last quadrupole, drawn from the measured Twiss parameters. The beam is wide in angle horizontally and correlated (tilted) vertically. Hover over or focus an ellipse for its parameters.</figcaption>
+    <figcaption>rms (1σ) ellipses at the SciFi detector, 855 mm after the last quadrupole, drawn from the measured Twiss parameters. The beam is wide in angle horizontally and correlated (tilted) vertically. Hover over an ellipse for its parameters.</figcaption>
     <details><summary>Show as table</summary>
       <table class="data-table"><thead><tr><th>Parameter</th><th class="num">Horizontal</th><th class="num">Vertical</th></tr></thead><tbody>
         <tr><td>α</td><td class="num">0.0384 ± 0.0029</td><td class="num">−0.6219 ± 0.0167</td></tr>
@@ -102,10 +102,10 @@
   </div>
 
   <div class="callout">
-    <p><strong>Outcome.</strong> The 125 MeV/c "new" tune in the Z-configuration combines the highest rate with the lowest emittances, so I recommended it as the leading candidate for muEDM Phase II. Its emittances (920 and 213 mm·mrad) are the Phase II beam parameters quoted in the collaboration's 2025 design paper, <a href="https://doi.org/10.1140/epjc/s10052-025-14295-7" target="_blank" rel="noopener">EPJ C 85, 622</a>.</p>
+    <p><strong>Outcome.</strong> The 125 MeV/c "new" tune in the Z-configuration combines the highest rate with the lowest emittances, so I recommended it for muEDM Phase II. Its emittances (920 and 213 mm·mrad) are the Phase II beam parameters quoted in the collaboration's 2025 design paper, <a href="https://doi.org/10.1140/epjc/s10052-025-14295-7" target="_blank" rel="noopener">EPJ C 85, 622</a>.</p>
   </div>
 
-  <h2>Simulation: three codes, one beam</h2>
+  <h2>Simulation</h2>
   <p>Starting from the phase space measured upstream of the final quadrupole doublet, I propagated the beam to the SciFi detector in each code and compared the result with the measurement.</p>
   <div class="fig-row">
     <figure class="chart-card">
@@ -129,14 +129,14 @@
     </figure>
   </div>
 
-  <h2>Open questions I flagged</h2>
+  <h2>Open questions</h2>
   <ul class="plain">
     <li><strong>Vertical dispersion.</strong> At 100 MeV/c the beam shows non-zero <em>vertical</em> energy dispersion, although µE1 never bends vertically. The most likely source is the upstream pion-decay solenoid twisting the beam. This needs dedicated measurements, because it feeds directly into Phase II systematics.</li>
     <li><strong>Missing correlations.</strong> Dipole scans are needed to measure the angle–momentum terms (σ<sub>θδ</sub>, σ<sub>φδ</sub>), and magnet hysteresis was not yet quantified.</li>
     <li><strong>Full-beamline model.</strong> The back-propagation works for the final doublet. Extending it through the whole line, where modelling the ASK bending magnets is the main hurdle, would let the beam be optimised offline for Phase II.</li>
   </ul>
 
-  <h2>Evidence</h2>
+  <h2>References</h2>
   <ul class="plain">
     <li>Thesis: <em>Characterization of the 6D Phase Space of a Muon Beam for the Measurement of the Muon Electric Dipole Moment</em>, IISER Pune (2025). Supervisor: Dr. Philipp Schmidt-Wellenburg, PSI. <a href="https://dr.iiserpune.ac.in/items/798ab5f2-210d-47e6-964f-2ca9cfb8442b" target="_blank" rel="noopener">Full text in the IISER Pune repository ↗</a></li>
     <li>Talk: "MuE1 Characterisation Z-configuration for the muEDM Experiment", muEDM Collaboration Meeting, PSI, December 2024.</li>
