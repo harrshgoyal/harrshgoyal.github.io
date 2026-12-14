@@ -48,7 +48,8 @@ Anything with a logo, on any page, uses the same layout (`.logo-head` in `styles
 - The logo sits on the left, centred in a fixed-width column, so all titles start at the same indent.
 - The title is centred vertically on the logo; the details (date, place) start on the next line at the title's indent.
 - Every logo covers the same area, about 7250 px² (`--logo-side`); the CSS computes each logo's height from its aspect ratio, so wide logos come out shorter. Logos wider than 2.25 : 1 are scaled down to fit the column.
-- Variants: `--logo-scale` resizes a group (the timeline's institute logos use 0.75); class `plain` drops the tile border, for transparent logos; a logo with a dark-mode version is two `<img>` with classes `light-only` and `dark-only`.
+- Two layouts share these sizing rules: `.logo-head` (logo left, title beside it) and `.logo-stack` (logo on top, text centred below; used for the degrees in the Home timeline).
+- Variants: `--logo-scale` resizes a group (the Home timeline uses 0.75); class `plain` drops the tile border, for transparent logos; a logo with a dark-mode version is two `<img>` with classes `light-only` and `dark-only`. If the dark image has a different shape (e.g. a square tile), give that `<img>` its own `style="--ar: W/H"`.
 
 To add one:
 
@@ -63,15 +64,7 @@ To add one:
 </div>
 ```
 
-Institute logo in the Home page timeline, with a dark-mode version:
-
-```html
-<li><time>2022</time><div class="logo-head plain" style="--ar: W/H">
-  <img class="light-only" src="assets/logos/eth.webp" width="W" height="H" alt="ETH Zurich" loading="lazy">
-  <img class="dark-only" src="assets/logos/eth-dark.webp" width="W" height="H" alt="ETH Zurich" loading="lazy">
-  <strong>Title</strong><span>Description</span>
-</div></li>
-```
+The Home page timeline has one row per degree (`<li class="tl-period">`): a `.logo-stack` degree block on the left, and the internships and projects from that period on the right as `.logo-head` items, newest first. See the comment above `<ol class="timeline">` in `index.html`.
 
 ## Publishing (GitHub Pages)
 
