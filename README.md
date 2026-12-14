@@ -4,7 +4,10 @@ A static site in plain HTML, CSS and JavaScript. It has no build step and no dep
 
 | File | Purpose |
 |---|---|
-| `index.html` | Home: summary, muEDM explainer, case studies, publications & talks, skills linked to evidence, timeline, contact |
+| `index.html` | Home: summary banner, muEDM explainer, timeline, contact. Also redirects old single-page links (`index.html#work`, `#thesis`, …) to the new pages |
+| `work.html` | Case studies with the topic filters |
+| `publications.html` | Publications and talks, newest first |
+| `skills.html` | Skills, each linked to the case studies on `work.html` that use it |
 | `cv.html` | Public CV. Its print stylesheet gives a clean PDF via *Print → Save as PDF* |
 | `styles.css` | All styling. Colours are CSS variables at the top; dark mode uses `[data-theme="dark"]` |
 | `script.js` | Theme toggle, project filters, draft mode |
@@ -26,12 +29,16 @@ Unfinished content (missing figures, profile links, thesis and slide links) is m
 To finish an item, fill in the real link or figure and remove `draft-only` and `todo` from its class. A full list of what's left:
 
 ```sh
-grep -n 'draft-only\|TODO' index.html cv.html
+grep -n 'draft-only\|TODO' *.html projects/*.html
 ```
+
+## Pages
+
+Each page in the top menu (Home, Work, Publications, Skills, CV) is its own HTML file with the same header. When you add a page, copy the header from an existing one and set `aria-current="page"` on its own menu link.
 
 ## Adding a project
 
-Copy an existing `<article class="case">` block in `index.html`. Fill in **Question / My role / Result**, the tags, and evidence links (DOI, code, slides). Set `data-tags` to one or more of `particle`, `cosmology`, `software` for the filters. Give it an `id` and link to it from the skills table.
+Copy an existing `<article class="case">` block in `work.html`. Fill in **Question / My role / Result**, the tags, and evidence links (DOI, code, slides). Set `data-tags` to one or more of `particle`, `cosmology`, `software` for the filters. Give it an `id` and link to it from the skills table in `skills.html` as `work.html#id`.
 
 ## Publishing (GitHub Pages)
 

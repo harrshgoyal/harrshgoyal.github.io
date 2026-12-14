@@ -12,8 +12,8 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
   <link rel="stylesheet" href="styles.css">
+  <script>/* Old single-page links (index.html#work etc.) now live on their own pages */(function(){var h=location.hash.slice(1),p={work:'work.html',publications:'publications.html',skills:'skills.html'};if(p[h])location.replace(p[h]);else if(['phd-muedm','thesis','paper','knnpy','lensing','cern','eth'].indexOf(h)>-1)location.replace('work.html#'+h)})()</script>
   <script src="script.js" defer></script>
-  <script src="charts.js" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Harrsh Goyal","jobTitle":"Doctoral researcher, experimental particle physics",
    "affiliation":[{"@type":"CollegeOrUniversity","name":"Technical University of Munich"},{"@type":"ResearchOrganization","name":"Paul Scherrer Institute"}],
@@ -26,12 +26,12 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top">Harrsh Goyal</a>
+    <a class="brand" href="index.html">Harrsh Goyal</a>
     <nav class="site-nav" aria-label="Main">
-      <a href="#research">Research</a>
-      <a href="#work">Work</a>
-      <a href="#publications">Publications</a>
-      <a href="#skills">Skills</a>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="work.html">Work</a>
+      <a href="publications.html">Publications</a>
+      <a href="skills.html">Skills</a>
       <a href="cv.html">CV</a>
     </nav>
     <button class="theme-toggle" type="button" aria-label="Toggle colour theme">
@@ -46,8 +46,9 @@
   <!-- ===================== HERO ===================== -->
   <section class="hero" id="top">
     <div class="wrap">
+      <!-- The name is already in the header; the h1 stays for screen readers and search engines -->
+      <h1 class="visually-hidden">Harrsh Goyal</h1>
       <p class="label">Experimental particle physics</p>
-      <h1>Harrsh Goyal</h1>
       <p class="role">
         <strong>PhD researcher at the Technical University of Munich</strong>, working on
         <strong>muEDM</strong>, a search for the electric dipole moment of the muon at the
@@ -143,228 +144,6 @@
           </svg>
           <figcaption>Schematic illustration, not data. The radial electric field cancels the anomalous (g−2) spin precession. Any remaining tilt of the spin out of the orbital plane comes from an EDM. Details: <a href="https://doi.org/10.1140/epjc/s10052-025-14295-7" target="_blank" rel="noopener">Adelmann et al., EPJ C 85, 622 (2025)</a>.</figcaption>
         </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== WORK / CASE STUDIES =====================
-       Each project is one <article class="case">. To add a figure, put the image in
-       assets/figures/ and replace the <div class="fig-slot draft-only"> with:
-         <figure><img src="assets/figures/NAME.png" alt="What the plot shows" loading="lazy" width="800" height="600">
-           <figcaption>One-sentence takeaway. Source / approval note.</figcaption></figure>
-       data-tags controls the filter buttons (space-separated). -->
-  <section class="section" id="work">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Selected work</h2>
-        <p>For each project: the question, what I did myself, and where to check it.</p>
-      </div>
-
-      <div class="filters" role="group" aria-label="Filter projects">
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" data-filter="particle" aria-pressed="false">Particle physics</button>
-        <button type="button" data-filter="cosmology" aria-pressed="false">Cosmology</button>
-        <button type="button" data-filter="software" aria-pressed="false">Software</button>
-      </div>
-
-      <div class="cases">
-
-        <article class="case" id="phd-muedm" data-tags="particle">
-          <div>
-            <div class="case-meta"><span class="label">PhD · since Aug 2026</span><span class="label">TUM · PSI</span></div>
-            <h3>Analysis, systematics and hardware for muEDM</h3>
-            <p class="summary">Doctoral research in the group of Prof. Bastian Märkisch (Particle Physics at Low Energies, TUM), within the muEDM collaboration at PSI.</p>
-            <dl>
-              <dt>Focus</dt><dd>Data analysis and systematic-effect studies for the muon EDM measurement, plus hands-on work on the experiment's hardware.</dd>
-              <dt>Status</dt><dd>Started August 2026. Results will appear here as they become public.</dd>
-            </dl>
-            <ul class="tags"><li>C++/ROOT</li><li>Python</li><li>Geant4</li><li>Systematics</li></ul>
-          </div>
-          <div class="fig-slot draft-only">Figure placeholder: a key plot from your PhD work. Use only results the collaboration has approved for public release.</div>
-        </article>
-
-        <article class="case" id="thesis" data-tags="particle software">
-          <div>
-            <div class="case-meta"><span class="label">Master's thesis · 2024–2025</span><span class="label">PSI · IISER Pune</span></div>
-            <h3>6D phase space of the µE1 muon beam for muEDM Phase II</h3>
-            <p class="summary">I measured and modelled the muon beam that PSI's µE1 beamline delivers in its Z-configuration, which had not been characterised before.</p>
-            <dl>
-              <dt>Question</dt><dd>Which µE1 beam tune gives muEDM Phase II the most usable 125 MeV/c muons, and can simulations reproduce it?</dd>
-              <dt>My role</dt><dd>June 2024 beamtime (setup, detector holders I designed in Onshape, data taking), the full analysis, and modelling in TRANSPORT, XSuite and G4beamline.</dd>
-              <dt>Result</dt><dd>The Z-configuration's 125 MeV/c tune gave the highest rate measured, <strong>1.1 × 10⁸ μ⁺/s</strong>, with emittances of <strong>920 / 213 mm·mrad</strong>. These emittances are the Phase II beam parameters in the <a href="#paper">2025 design paper</a>. XSuite reproduced the measured beam to within <strong>0.21 %</strong>.</dd>
-            </dl>
-            <ul class="tags"><li>Beam dynamics</li><li>DAQ</li><li>C++/ROOT</li><li>Python</li><li>XSuite</li><li>G4beamline</li></ul>
-            <div class="evidence">
-              <a href="projects/mue1-phase-space.html"><strong>Read the case study →</strong></a>
-              <a href="https://dr.iiserpune.ac.in/items/798ab5f2-210d-47e6-964f-2ca9cfb8442b" target="_blank" rel="noopener">Thesis ↗</a>
-              <span class="muted">Talk: muEDM Collaboration Meeting, PSI, Dec 2024</span>
-            </div>
-          </div>
-          <figure class="chart-card">
-            <h4>Emittance at 125 MeV/c, Z vs U configuration (mm·mrad)</h4>
-            <ul class="legend" aria-hidden="true"><li><i></i>Z-config, 2024 (this work)</li><li><i class="s2"></i>U-config, 2019</li></ul>
-            <div data-chart="emittance"></div>
-            <figcaption>Lower is better: more of the beam fits into the experiment's acceptance. U values from M. Sakurai (ETH, 2023).</figcaption>
-            <details><summary>Show as table</summary>
-              <table class="data-table"><thead><tr><th>Tune · plane</th><th class="num">Z 2024</th><th class="num">U 2019</th></tr></thead><tbody>
-                <tr><td>New · x</td><td class="num">920.3 ± 45.4</td><td class="num">946</td></tr>
-                <tr><td>New · y</td><td class="num">213.2 ± 8.1</td><td class="num">716</td></tr>
-                <tr><td>µSR · x</td><td class="num">860.8 ± 20.7</td><td class="num">995</td></tr>
-                <tr><td>µSR · y</td><td class="num">194.4 ± 5.9</td><td class="num">331</td></tr>
-              </tbody></table>
-            </details>
-          </figure>
-        </article>
-
-        <article class="case" id="paper" data-tags="particle">
-          <div>
-            <div class="case-meta"><span class="label">Publication · 2025</span><span class="label">muEDM collaboration</span></div>
-            <h3>A compact frozen-spin trap for the muon EDM</h3>
-            <p class="summary">The collaboration's design paper for muEDM, published in <em>Eur. Phys. J. C</em>. It sets out the physics case, the frozen-spin method and the Phase I apparatus at PSI.</p>
-            <dl>
-              <dt>Key numbers</dt><dd>Phase I: 23 MeV/c muons in a 2.5 T solenoid, with an effective field of about 165 MV/m in the muon rest frame. Target sensitivity σ(d) ≤ 4 × 10⁻²¹ e·cm in 200 days. Phase II: 125 MeV/c muons, aiming for 6 × 10⁻²³ e·cm.</dd>
-              <dt>My part</dt><dd>Co-author. The Phase II beam it specifies (over 10⁸ μ⁺/s at 125 MeV/c, with emittances of 920 and 213 π mm·mrad) matches my <a href="#thesis">µE1 measurements</a>.</dd>
-            </dl>
-            <ul class="tags"><li>Frozen-spin technique</li><li>Experiment design</li></ul>
-            <div class="evidence">
-              <a href="https://doi.org/10.1140/epjc/s10052-025-14295-7" target="_blank" rel="noopener">DOI ↗</a>
-              <a href="https://arxiv.org/abs/2501.18979" target="_blank" rel="noopener">arXiv:2501.18979 ↗</a>
-            </div>
-          </div>
-          <figure class="fig">
-            <img src="assets/figures/muedm-apparatus-sketch-epjc2025.webp" width="1500" height="732" loading="lazy" alt="Annotated sketch of the muEDM apparatus. Top view: muons enter the PSC solenoid through a shielded injection channel, are kicked onto a stored orbit by a magnetic pulse coil, and circulate between a high-voltage electrode and a ground shell that create the frozen-spin electric field. Scintillating fibres around the orbit detect decay positrons. Front view: the electrode, ground shell and fibre layers in cross section.">
-            <figcaption>The muEDM experimental concept: compact solenoid, shielded injection and positron detectors (top and front views). Fig. 2 of Adelmann et al., <em>EPJ C</em> 85, 622 (2025), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</figcaption>
-          </figure>
-        </article>
-
-        <article class="case" id="knnpy" data-tags="cosmology software">
-          <div>
-            <div class="case-meta"><span class="label">Software · 2025</span><span class="label">IISER Pune</span></div>
-            <h3>kNNpy: nearest-neighbour statistics for cosmology</h3>
-            <p class="summary">A Python package for higher-order clustering analyses using k-nearest-neighbour distributions, developed with the group of Arka Banerjee.</p>
-            <dl>
-              <dt>Question</dt><dd>kNN distributions capture clustering information beyond the two-point correlation function. How can this be made easy to apply to cosmological data and simulations?</dd>
-              <dt>My role</dt><dd>Co-developer of the package as part of a collaborative development team.</dd>
-            </dl>
-            <ul class="tags"><li>Python</li><li>Cosmology</li><li>Open source</li></ul>
-            <div class="evidence">
-              <a href="https://kitnenikatnivasi.github.io/" target="_blank" rel="noopener">Project website ↗</a>
-              <a href="https://github.com/KitneNikatNivasi/cosmo-kNN" target="_blank" rel="noopener">Code on GitHub ↗</a>
-            </div>
-          </div>
-          <div class="fig-slot draft-only">Figure placeholder: e.g. an example kNN-CDF plot produced with the package.</div>
-        </article>
-
-        <article class="case" id="lensing" data-tags="cosmology">
-          <div>
-            <div class="case-meta"><span class="label">Research project · 2022–2024</span><span class="label">IISER Pune</span></div>
-            <h3>Telling dark-matter models apart with weak lensing</h3>
-            <p class="summary">Used simulations and weak gravitational lensing in galaxy clusters to study how different dark-matter models could be distinguished observationally.</p>
-            <ul class="tags"><li>Cosmology</li><li>Simulation</li><li>Python</li><li>C++/ROOT</li></ul>
-            <div class="evidence"><a href="https://lagrangians2lasers.github.io/2025-04-10-harrsh-goyal/" target="_blank" rel="noopener">Talk: "Dark Matter in Contemporary Research", IISER Pune, Apr 2025 ↗</a></div>
-          </div>
-          <div class="fig-slot draft-only">Figure placeholder: e.g. lensing profiles for two dark-matter models.</div>
-        </article>
-
-        <article class="case" id="cern" data-tags="particle">
-          <div>
-            <div class="case-meta"><span class="label">CERN Summer Student · 2023</span><span class="label">EPFL · CERN</span></div>
-            <h3>NA62 and feasibility studies for HIKE</h3>
-            <p class="summary">Research with the group of Radoslav Marchevski (LPHE, EPFL) on NA62, CERN's rare-kaon-decay experiment, and on feasibility studies for its proposed high-intensity successor, HIKE.</p>
-            <ul class="tags"><li>High-energy physics</li><li>C++/ROOT</li><li>Detector studies</li></ul>
-            <div class="evidence"><a href="https://lagrangians2lasers.github.io/2023-10-09-harrsh-goyal/" target="_blank" rel="noopener">Talk: "HIKE — CERN's New Kaon CP Violation Experiment", IISER Pune, Oct 2023 ↗</a></div>
-          </div>
-        </article>
-
-        <article class="case" id="eth" data-tags="particle">
-          <div>
-            <div class="case-meta"><span class="label">Summer internship · 2022</span><span class="label">ETH Zurich</span></div>
-            <h3>Low-energy precision physics: MuMass and GRASIAN</h3>
-            <p class="summary">Work in the Crivelli group at ETH Zurich on the MuMass experiment (precision spectroscopy of muonium) and the GRASIAN project, covering data analysis and experimental design.</p>
-            <ul class="tags"><li>Precision physics</li><li>Data analysis</li><li>Experimental design</li></ul>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== PUBLICATIONS & TALKS ===================== -->
-  <section class="section" id="publications">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Publications &amp; talks</h2>
-        <p>Every entry links to something you can check yourself.</p>
-      </div>
-      <div class="two-col">
-        <div>
-          <h3>Publications</h3>
-          <ol class="pubs">
-            <li>
-              <span class="badge">Journal · co-author</span>
-              <span class="title">A compact frozen-spin trap for the search for the electric dipole moment of the muon</span>
-              <span class="venue">A. Adelmann et al. (muEDM collaboration), <em>Eur. Phys. J. C</em> <strong>85</strong>, 622 (2025)</span>
-              <div class="evidence">
-                <a href="https://doi.org/10.1140/epjc/s10052-025-14295-7" target="_blank" rel="noopener">DOI ↗</a>
-                <span class="muted">Open access</span>
-                <a href="https://arxiv.org/abs/2501.18979" target="_blank" rel="noopener">arXiv:2501.18979 ↗</a>
-              </div>
-            </li>
-            <li>
-              <span class="badge">Thesis</span>
-              <span class="title">Characterization of the 6D Phase Space of a Muon Beam for the Measurement of the Muon Electric Dipole Moment</span>
-              <span class="venue">H. Goyal, Master's thesis, IISER Pune (2025)</span>
-              <div class="evidence"><a href="projects/mue1-phase-space.html">Case study</a><a href="https://dr.iiserpune.ac.in/items/798ab5f2-210d-47e6-964f-2ca9cfb8442b" target="_blank" rel="noopener">Full text (IISER Pune repository) ↗</a></div>
-            </li>
-          </ol>
-        </div>
-        <div>
-          <h3>Talks</h3>
-          <ol class="pubs">
-            <li>
-              <span class="badge">Collaboration</span>
-              <span class="title">MuE1 Characterisation Z-configuration for the muEDM Experiment</span>
-              <span class="venue">muEDM Collaboration Meeting, PSI · Dec 2024</span>
-            </li>
-            <li>
-              <span class="badge">Seminar</span>
-              <span class="title">Dark Matter in Contemporary Research</span>
-              <span class="venue">Lagrangians 2 Lasers, IISER Pune · Apr 2025</span>
-              <div class="evidence"><a href="https://lagrangians2lasers.github.io/2025-04-10-harrsh-goyal/" target="_blank" rel="noopener">Talk page ↗</a></div>
-            </li>
-            <li>
-              <span class="badge">Seminar</span>
-              <span class="title">HIKE — CERN's New Kaon CP Violation Experiment</span>
-              <span class="venue">Lagrangians 2 Lasers, IISER Pune · Oct 2023</span>
-              <div class="evidence"><a href="https://lagrangians2lasers.github.io/2023-10-09-harrsh-goyal/" target="_blank" rel="noopener">Talk page ↗</a></div>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== SKILLS WITH EVIDENCE ===================== -->
-  <section class="section" id="skills">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Skills, with evidence</h2>
-        <p>Instead of a bare list, each skill links to the projects where I used it.</p>
-      </div>
-      <div class="table-wrap">
-        <table class="skills">
-          <thead><tr><th scope="col">Skill</th><th scope="col">Used in</th></tr></thead>
-          <tbody>
-            <tr><td>C++ / ROOT</td><td><a href="#phd-muedm">muEDM PhD</a> · <a href="#thesis">Beam phase space</a> · <a href="#lensing">Weak lensing</a> · <a href="#cern">NA62/HIKE</a></td></tr>
-            <tr><td>Python</td><td><a href="#knnpy">kNNpy</a> · <a href="#thesis">Beam phase space</a> · <a href="#lensing">Weak lensing</a></td></tr>
-            <tr><td>Geant4 · G4beamline</td><td><a href="#phd-muedm">muEDM PhD</a> · <a href="#thesis">Beam phase space</a></td></tr>
-            <tr><td>Beam dynamics · TRANSPORT · XSuite</td><td><a href="#thesis">Beam phase space</a> (<a href="projects/mue1-phase-space.html">case study</a>)</td></tr>
-            <tr><td>Experimental design · DAQ</td><td><a href="#thesis">Beam phase space</a> · <a href="#cern">NA62/HIKE</a> · <a href="#eth">MuMass</a></td></tr>
-            <tr><td>Collaborative software</td><td><a href="#knnpy">kNNpy</a> · <a href="#phd-muedm">muEDM</a></td></tr>
-            <tr><td>CAD (Onshape) · 3D printing</td><td><a href="#thesis">Beam phase space</a>: detector holders for the beamtime</td></tr>
-            <tr><td>Profiling (igprof), beginner</td><td><a href="#phd-muedm">muEDM PhD</a></td></tr>
-          </tbody>
-        </table>
       </div>
     </div>
   </section>
