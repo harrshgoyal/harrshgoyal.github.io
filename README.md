@@ -13,6 +13,7 @@ A static site in plain HTML, CSS and JavaScript. It has no build step and no dep
 | `script.js` | Theme toggle, project filters, draft mode |
 | `charts.js` | Interactive SVG charts (emittance, phase-space ellipses) drawn from the thesis tables. Data lives at the top of each chart function |
 | `projects/` | One page per in-depth case study (currently `mue1-phase-space.html`) |
+| `assets/logos/` | Project logos (from each project's GitHub repo, resized to 144 px high WebP) |
 | `assets/figures/` | Plots and images (see its README for the approval and quality checklist) |
 | `*.pdf` | Reference material (CV, thesis, paper). **All PDFs are git-ignored and never published.** |
 
